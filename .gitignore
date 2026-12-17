@@ -1,0 +1,63 @@
+# dependencies
+node_modules
+
+# yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# eslint
+.eslintcache
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
+
+# build output
+.next
+**/.next
+out
+coverage
+coverage.json
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode
+.idea
+.cursor
+
+# local agent files
+.agents
+.claude
+.opencode
+.mcp.json
+opencode.json
+AGENTS.md
+CLAUDE.md
+
+# local notes, not the submitted report
+отчет/прогон-тестов.html
+отчет/тесты.txt
+конспект.md
+план_общий.md
+этап_*.md
+ЗАДАНИЕ*.pdf
+
+# scaffold template extras
+.github
+.husky
+.lintstagedrc.js
+CONTRIBUTING.md
+funding.json
+
+# cli
+dist
